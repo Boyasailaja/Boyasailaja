@@ -1,134 +1,192 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Sailaja+Boya;Data+Science+Student+%7C+Aspiring+Data+Analyst;Exploring+AI+%26+Machine+Learning;Building+Data-Driven+Solutions" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Sailaja+Boya;Data+Science+Graduate+%7C+Aspiring+Data+Scientist;AI+%26+Machine+Learning+Enthusiast;Building+Data-Driven+Solutions" alt="Typing SVG" />
 </h1>
 
-<h3 align="center">🚀 Senior Data Scientist & AI Agents Engineer | Hyderabad, India</h3>
+<h3 align="center">
+🚀 Data Science Graduate | Aspiring Data Scientist & AI Engineer | India
+</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sumitsartale4952&label=Profile%20views&color=0e75b6&style=flat" alt="sumitsartale4952" />
-  <img src="https://img.shields.io/badge/Experience-4%2B%20Years-brightgreen?style=flat" />
-  <img src="https://img.shields.io/badge/Focus-AI%20Agents%20%26%20LLMs-blue?style=flat" />
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Work-success?style=flat" />
+<img src="https://komarev.com/ghpvc/?username=sailajaboya&label=Profile%20views&color=0e75b6&style=flat" />
+
+<img src="https://img.shields.io/badge/Focus-Data%20Science%20%26%20AI-blue?style=flat" />
+
+<img src="https://img.shields.io/badge/Status-Fresher%20%7C%20Open%20to%20Work-success?style=flat" />
 </p>
 
-<img align="right" alt="AI coding" width="380" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif"/>
+<img align="right" width="380" alt="AI Coding"
+src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif"/>
 
 ---
 
-## 👨‍💻 About Me
+# 👩‍💻 About Me
 
-- 🔭 **4+ years** of experience in **Data Science, Machine Learning & AI Agents**
-- 🤖 Specialized in building **Autonomous AI Agents** using LangChain, LangGraph & CrewAI
-- 🧠 Working with **LLMs** (GPT-4, Claude, Gemini) for production-grade applications
-- 🌱 Currently deepening expertise in **Agentic AI**, **RAG Pipelines** & **Django REST APIs**
-- 🏆 Experienced in **end-to-end ML pipelines** — from EDA to deployment
-- ☁️ Hands-on with **Azure ML**, cloud deployments & scalable data architecture
-- 📊 Passionate about turning raw data into **actionable business insights**
-- 📫 Reach me at: **ssartale6@gmail.com**
-- 📍 Based in **Hyderabad, India**
+Hi 👋, I'm **Sailaja Boya**, a passionate **Data Science graduate and aspiring Data Scientist & AI Engineer** from **Adoni, Andhra Pradesh, India**.
 
----
+- 🎓 Completed **B.Tech in Computer Science Engineering (Data Science)** from **G Pullaiah College of Engineering and Technology (2022 - 2026)**.
+- 🤖 Interested in **Artificial Intelligence, Machine Learning, Deep Learning, NLP, and Generative AI**.
+- 🐍 Skilled in **Python, SQL, Pandas, NumPy, Scikit-Learn, TensorFlow, and Data Visualization**.
+- 📊 Experienced in **Data Analysis, Exploratory Data Analysis (EDA), Machine Learning Models, and Dashboard Development**.
+- 🧠 Exploring modern AI technologies like **LLMs, RAG, Transformers, Hugging Face, LangChain, and AI Agents**.
+- 📈 Passionate about transforming data into meaningful insights and creating intelligent solutions.
+- 🚀 Continuously learning and improving skills in **AI, ML, Data Analytics, and Generative AI**.
+- 🤝 Open to opportunities in **Data Science, Data Analytics, Machine Learning, and AI roles**.
 
-## 🤖 AI & LLM Expertise
-
-```python
-ai_stack = {
-    "LLM Frameworks":    ["LangChain", "LangGraph", "CrewAI", "AutoGen"],
-    "LLMs Used":         ["GPT-4o", "Claude 3.5", "Gemini", "Llama 3"],
-    "Agent Patterns":    ["ReAct", "Tool Use", "Multi-Agent", "RAG"],
-    "Vector Databases":  ["FAISS", "Pinecone", "ChromaDB", "Weaviate"],
-    "MLOps":             ["MLflow", "DVC", "Docker", "Azure ML"],
-    "Deployment":        ["FastAPI", "Django", "Streamlit", "Flask"],
-}
-```
+📫 **Email:** sailuboya4@gmail.com  
+📍 **Location:** Adoni, Andhra Pradesh, India
 
 ---
 
-## 🛠️ Tech Stack
+# 🛠️ Technical Skills
 
-### 🧠 AI / ML / Data Science
+### 👩‍💻 Programming Languages
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=OpenCV&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-### 🤖 AI Agents & LLMs
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### 🌐 Web & Backend
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
-### 🗄️ Databases & Cloud
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![Java](https://img.shields.io/badge/Java-orange?style=for-the-badge&logo=java)
 
 ---
 
-## 📊 GitHub Stats
+### 📊 Data Science & Machine Learning
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sumitsartale4952&show_icons=true&theme=tokyonight&locale=en" alt="Stats" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=sumitsartale4952&show_icons=true&theme=tokyonight&layout=compact" alt="Top Langs" height="180"/>
-</p>
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sumitsartale4952&theme=tokyonight" alt="Streak Stats"/>
-</p>
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
 
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn)
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow)
 
 ---
 
-## 🚀 Featured Projects
+### 🤖 AI & Generative AI
 
-| 🔥 Project | 📝 Description | 🛠️ Tech |
-|---|---|---|
-| **AI Research Agent** | Multi-agent system that autonomously researches, summarizes & reports on any topic | LangGraph, GPT-4o, FAISS |
-| **Predictive Analytics Dashboard** | End-to-end ML pipeline with real-time predictions & interactive BI dashboard | Scikit-learn, Streamlit, Azure |
-| **RAG-Powered Chatbot** | Production RAG chatbot over enterprise documents with hybrid search | LangChain, Pinecone, Django |
-| **CV Object Detection Pipeline** | Real-time object detection & tracking system for industrial use | OpenCV, TensorFlow, YOLO |
+- Machine Learning Algorithms
+- Deep Learning (ANN, CNN, RNN, LSTM)
+- Natural Language Processing
+- Transformers
+- Large Language Models (LLMs)
+- Retrieval Augmented Generation (RAG)
+- Hugging Face
+- LangChain
 
 ---
 
-## 📈 Contribution Graph
+### 📈 Data Analytics & Visualization
+
+- Exploratory Data Analysis (EDA)
+- Power BI
+- Tableau
+- Matplotlib
+- Seaborn
+- Advanced Excel
+
+---
+
+### 🧰 Tools
+
+- GitHub
+- Jupyter Notebook
+- VS Code
+- Google Colab
+
+---
+
+# 🚀 Projects
+
+## 🧠 Smart Document Processing System (NLP + RAG)
+
+**Technologies:** Python, NLP, BERT, Hugging Face, Vector Database
+
+- Developed an NLP-based document processing system for extracting and analyzing information.
+- Implemented text preprocessing and embedding generation.
+- Used AI techniques for intelligent document search and retrieval.
+
+---
+
+## 📊 Cosmetics Insights Dashboard (Tableau)
+
+**Technologies:** Tableau, Data Analytics
+
+- Created an interactive dashboard to analyze cosmetic trends.
+- Performed data visualization to identify patterns and insights.
+- Presented business insights using charts and graphs.
+
+---
+
+## 😊 Social Media Sentiment Analysis
+
+**Technologies:** Python, NLP, Machine Learning
+
+- Built a sentiment analysis model to classify user opinions.
+- Applied text preprocessing and machine learning techniques.
+- Analyzed positive and negative sentiment patterns.
+
+---
+
+# 🎓 Education
+
+### Bachelor of Technology - Computer Science Engineering (Data Science)
+
+**G Pullaiah College of Engineering and Technology**  
+📅 2022 - 2026
+
+**Coursework:**
+- Machine Learning
+- Artificial Intelligence
+- Deep Learning
+- Database Management Systems
+- SQL
+- Data Analytics
+
+---
+
+# 📜 Certifications
+
+- Generative AI Specialization – Coursera *(In Progress)*
+- Data Analytics with Tableau – SmartBridge Internship
+- Python (Basic) – HackerRank
+- C# (Basic) – HackerRank
+- Cloud Computing – edX
+
+---
+
+# 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sumitsartale4952&theme=tokyo-night&hide_border=true" alt="Activity Graph"/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=sailajaboya&show_icons=true&theme=tokyonight"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sailajaboya&layout=compact&theme=tokyonight"/>
+
 </p>
 
 ---
 
-## 🤝 Connect With Me
+# 🤝 Connect With Me
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/sumit-sunil-sartale-469791232/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://www.kaggle.com/sunnysartale" target="_blank">
-    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
-  </a>
-  <a href="mailto:ssartale6@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/sumitsartale4952" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+<p>
+
+<a href="https://linkedin.com">
+<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:sailuboya4@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail"/>
+</a>
+
+<a href="https://github.com">
+<img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github"/>
+</a>
+
 </p>
 
 ---
 
 <p align="center">
-  <i>"Data is the new oil, but AI Agents are the refinery."</i><br/>
-  <b>— Sumit Sartale</b>
-</p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+✨ "Turning data into insights and building intelligent solutions with AI." ✨
+
 </p>
