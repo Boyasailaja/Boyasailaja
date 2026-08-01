@@ -1,21 +1,25 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Sailaja+Boya;Data+Science+Graduate+%7C+Aspiring+Data+Scientist;AI+%26+Machine+Learning+Enthusiast;Building+Data-Driven+Solutions" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I'm+Sailaja+Boya;Data+Science+Graduate;Aspiring+Data+Scientist+%7C+AI+Engineer;AI+%26+Machine+Learning+Enthusiast" alt="Typing SVG" />
 </h1>
 
 <h3 align="center">
-🚀 Data Science Graduate | Aspiring Data Scientist & AI Engineer | India
+🚀 Data Science Graduate | Aspiring Data Scientist | AI & Machine Learning Enthusiast
 </h3>
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=sailajaboya&label=Profile%20views&color=0e75b6&style=flat" />
 
-<img src="https://img.shields.io/badge/Focus-Data%20Science%20%26%20AI-blue?style=flat" />
+<img src="https://komarev.com/ghpvc/?username=Boyasailaja&label=Profile%20Views&color=0e75b6&style=flat"/>
 
-<img src="https://img.shields.io/badge/Status-Fresher%20%7C%20Open%20to%20Work-success?style=flat" />
+<img src="https://img.shields.io/badge/Focus-Data%20Science%20%7C%20AI%20%7C%20ML-blue"/>
+
+<img src="https://img.shields.io/badge/Status-Fresher%20%7C%20Open%20to%20Work-success"/>
+
 </p>
+
 
 <img align="right" width="380" alt="AI Coding"
 src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif"/>
+
 
 ---
 
@@ -26,20 +30,22 @@ Hi 👋, I'm **Sailaja Boya**, a passionate **Data Science graduate and aspiring
 - 🎓 Completed **B.Tech in Computer Science Engineering (Data Science)** from **G Pullaiah College of Engineering and Technology (2022 - 2026)**.
 - 🤖 Interested in **Artificial Intelligence, Machine Learning, Deep Learning, NLP, and Generative AI**.
 - 🐍 Skilled in **Python, SQL, Pandas, NumPy, Scikit-Learn, TensorFlow, and Data Visualization**.
-- 📊 Experienced in **Data Analysis, Exploratory Data Analysis (EDA), Machine Learning Models, and Dashboard Development**.
-- 🧠 Exploring modern AI technologies like **LLMs, RAG, Transformers, Hugging Face, LangChain, and AI Agents**.
-- 📈 Passionate about transforming data into meaningful insights and creating intelligent solutions.
-- 🚀 Continuously learning and improving skills in **AI, ML, Data Analytics, and Generative AI**.
-- 🤝 Open to opportunities in **Data Science, Data Analytics, Machine Learning, and AI roles**.
+- 📊 Experienced in **Exploratory Data Analysis (EDA), Machine Learning models, and dashboard development**.
+- 🧠 Exploring advanced AI technologies like **LLMs, RAG, Transformers, Hugging Face, and LangChain**.
+- 📈 Passionate about transforming data into meaningful insights and building intelligent solutions.
+- 🚀 Continuously improving skills in **AI, Machine Learning, and Data Analytics**.
+- 🤝 Open to opportunities in **Data Science, Data Analytics, AI, and Machine Learning roles**.
 
-📫 **Email:** sailuboya4@gmail.com  
-📍 **Location:** Adoni, Andhra Pradesh, India
+📫 Email: **sailuboya4@gmail.com**  
+📍 Location: **Adoni, Andhra Pradesh, India**
+
 
 ---
 
 # 🛠️ Technical Skills
 
-### 👩‍💻 Programming Languages
+
+## 👩‍💻 Programming Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
@@ -47,9 +53,20 @@ Hi 👋, I'm **Sailaja Boya**, a passionate **Data Science graduate and aspiring
 
 ![Java](https://img.shields.io/badge/Java-orange?style=for-the-badge&logo=java)
 
+
 ---
 
-### 📊 Data Science & Machine Learning
+## 📊 Data Science & Machine Learning
+
+- Machine Learning Algorithms
+- Regression & Classification
+- Model Evaluation
+- Exploratory Data Analysis (EDA)
+- Feature Engineering
+- Data Preprocessing
+
+
+### Libraries & Frameworks
 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
 
@@ -59,134 +76,188 @@ Hi 👋, I'm **Sailaja Boya**, a passionate **Data Science graduate and aspiring
 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow)
 
+
+
 ---
 
-### 🤖 AI & Generative AI
+# 🤖 Artificial Intelligence Skills
 
-- Machine Learning Algorithms
 - Deep Learning (ANN, CNN, RNN, LSTM)
-- Natural Language Processing
+- Natural Language Processing (NLP)
+- Text Processing
+- Embeddings
 - Transformers
+- Generative AI
 - Large Language Models (LLMs)
 - Retrieval Augmented Generation (RAG)
 - Hugging Face
 - LangChain
 
+
 ---
 
-### 📈 Data Analytics & Visualization
+# 📈 Data Analytics & Visualization
 
-- Exploratory Data Analysis (EDA)
 - Power BI
 - Tableau
 - Matplotlib
 - Seaborn
 - Advanced Excel
+- Data Visualization
+- Business Insights
+
 
 ---
 
-### 🧰 Tools
+# 🧰 Tools
 
-- GitHub
-- Jupyter Notebook
-- VS Code
-- Google Colab
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github)
+
+![Jupyter](https://img.shields.io/badge/Jupyter-orange?style=for-the-badge&logo=jupyter)
+
+![VS Code](https://img.shields.io/badge/VS%20Code-blue?style=for-the-badge&logo=visualstudiocode)
+
+
 
 ---
 
-# 🚀 Projects
+# 🚀 Featured Projects
+
 
 ## 🧠 Smart Document Processing System (NLP + RAG)
 
-**Technologies:** Python, NLP, BERT, Hugging Face, Vector Database
+**Technologies:** Python | NLP | BERT | Hugging Face | RAG
 
-- Developed an NLP-based document processing system for extracting and analyzing information.
-- Implemented text preprocessing and embedding generation.
-- Used AI techniques for intelligent document search and retrieval.
+- Developed an AI-based document processing system using NLP techniques.
+- Applied text preprocessing and embedding generation.
+- Implemented intelligent document retrieval using AI methods.
+
+
 
 ---
 
-## 📊 Cosmetics Insights Dashboard (Tableau)
+## 📊 Cosmetics Insights Dashboard
 
-**Technologies:** Tableau, Data Analytics
+**Technologies:** Tableau | Data Analytics
 
 - Created an interactive dashboard to analyze cosmetic trends.
-- Performed data visualization to identify patterns and insights.
-- Presented business insights using charts and graphs.
+- Performed data visualization and data-driven analysis.
+- Generated insights using charts and reports.
+
+
 
 ---
 
 ## 😊 Social Media Sentiment Analysis
 
-**Technologies:** Python, NLP, Machine Learning
+**Technologies:** Python | NLP | Machine Learning
 
-- Built a sentiment analysis model to classify user opinions.
-- Applied text preprocessing and machine learning techniques.
-- Analyzed positive and negative sentiment patterns.
+- Built a sentiment classification model.
+- Applied NLP preprocessing techniques.
+- Analyzed customer opinions and sentiment patterns.
+
+
 
 ---
 
 # 🎓 Education
 
-### Bachelor of Technology - Computer Science Engineering (Data Science)
 
-**G Pullaiah College of Engineering and Technology**  
+## Bachelor of Technology - Computer Science Engineering (Data Science)
+
+**G Pullaiah College of Engineering and Technology**
+
 📅 2022 - 2026
 
-**Coursework:**
+
+### Coursework
+
 - Machine Learning
 - Artificial Intelligence
 - Deep Learning
-- Database Management Systems
 - SQL
+- Database Management Systems
 - Data Analytics
+- Python Programming
+
+
 
 ---
 
 # 📜 Certifications
 
-- Generative AI Specialization – Coursera *(In Progress)*
-- Data Analytics with Tableau – SmartBridge Internship
-- Python (Basic) – HackerRank
-- C# (Basic) – HackerRank
-- Cloud Computing – edX
+
+🏆 **Data Analytics with Tableau Internship - SmartBridge**
+
+- Created interactive dashboards using Tableau.
+- Analyzed datasets and generated business insights.
+
+
+🏆 **Generative AI Specialization - Coursera** *(In Progress)*
+
+- Learning Generative AI concepts, LLMs, and AI application development.
+
+
 
 ---
 
-# 📊 GitHub Stats
+# 📊 GitHub Statistics
+
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=sailajaboya&show_icons=true&theme=tokyonight"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Boyasailaja&show_icons=true&theme=tokyonight"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sailajaboya&layout=compact&theme=tokyonight"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Boyasailaja&layout=compact&theme=tokyonight"/>
 
 </p>
+
+
 
 ---
 
 # 🤝 Connect With Me
 
-<p>
 
-<a href="https://linkedin.com">
+<p align="left">
+
+
+<a href="YOUR_LINKEDIN_URL" target="_blank">
+
 <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
+
 </a>
+
 
 <a href="mailto:sailuboya4@gmail.com">
+
 <img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail"/>
+
 </a>
 
-<a href="https://github.com">
+
+<a href="https://github.com/Boyasailaja" target="_blank">
+
 <img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github"/>
+
 </a>
+
 
 </p>
+
 
 ---
 
 <p align="center">
 
 ✨ "Turning data into insights and building intelligent solutions with AI." ✨
+
+</p>
+
+
+<p align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
 
 </p>
